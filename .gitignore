@@ -1,0 +1,13 @@
+node_modules
+.env
+dist
+build
+uploads
+# Log files
+*.log
+
+# Project specific
+AGENTS.md
+PRD_Full_Stack_Training.md
+agents.md
+prd
